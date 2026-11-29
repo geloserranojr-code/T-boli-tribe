@@ -1,0 +1,8 @@
+{
+  "name": "T'boli Monograph — Peoples of Lake Sebu",
+  "description": "An archival cultural monograph exploring the history, social classes, governance, economy, traditions, deities, and contemporary challenges of the T'boli peoples of South Cotabato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
